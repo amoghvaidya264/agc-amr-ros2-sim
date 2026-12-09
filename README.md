@@ -2,6 +2,9 @@
 
 Simulation of an autonomous mobile robot (AMR) for factory material handling, built with ROS2 Jazzy and Gazebo Harmonic. This is the software side of Portal Dynamics' AMR-150, a differential-drive robot with a lift module for moving pallets in small and mid-size factories in India.
 
+## Demo
+https://github.com/user-attachments/assets/8a2099f3-5ecf-42bf-bbdd-05298062c67d
+
 ## What's here
 
 | Part | Location |
