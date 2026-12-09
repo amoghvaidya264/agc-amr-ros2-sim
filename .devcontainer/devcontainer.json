@@ -1,0 +1,23 @@
+{
+  "name": "ROS2 Jazzy",
+  "image": "arm64v8/ros:jazzy-perception",
+  "workspaceFolder": "/root/ros2_ws",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/root/ros2_ws,type=bind",
+  "runArgs": [
+    "--platform=linux/arm64",
+    "-e", "DISPLAY=host.docker.internal:0",
+    "-e", "LIBGL_ALWAYS_SOFTWARE=1",
+    "-v", "/tmp/.X11-unix:/tmp/.X11-unix"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-vscode.cpptools",
+        "twxs.cmake",
+        "ms-vscode.cmake-tools"
+      ]
+    }
+  },
+  "postCreateCommand": "apt-get update && apt-get install -y ros-jazzy-nav2-bringup ros-jazzy-nav2-msgs ros-jazzy-slam-toolbox ros-jazzy-robot-localization ros-jazzy-twist-mux ros-jazzy-xacro ros-jazzy-joint-state-publisher ros-jazzy-ros-gz libqt5widgets5 && echo 'source /opt/ros/jazzy/setup.bash' >> ~/.bashrc"
+}
